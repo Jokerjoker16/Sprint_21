@@ -12,3 +12,4 @@ public class Meat extends Food implements Discountable {
 }
 
 //тест
+//тест
